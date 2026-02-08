@@ -669,7 +669,12 @@ export default function AdminPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="admin@example.com"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="
+                        w-full px-4 py-3 rounded-xl border border-gray-300
+                        text-gray-900 placeholder-gray-400
+                        focus:ring-2 focus:ring-blue-500 focus:border-transparent
+                        dark:text-gray-900 dark:placeholder-gray-400 dark:bg-white
+                      "
                     />
                   </div>
                   <div>
@@ -679,7 +684,12 @@ export default function AdminPage() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="
+                        w-full px-4 py-3 rounded-xl border border-gray-300
+                        text-gray-900 placeholder-gray-400
+                        focus:ring-2 focus:ring-blue-500 focus:border-transparent
+                        dark:text-gray-900 dark:placeholder-gray-400 dark:bg-white
+                      "
                     />
                   </div>
 
@@ -707,7 +717,12 @@ export default function AdminPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="admin@example.com"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="
+                        w-full px-4 py-3 rounded-xl border border-gray-300
+                        text-gray-900 placeholder-gray-400
+                        focus:ring-2 focus:ring-blue-500 focus:border-transparent
+                        dark:text-gray-900 dark:placeholder-gray-400 dark:bg-white
+                      "
                     />
                   </div>
                   <div>
@@ -717,7 +732,12 @@ export default function AdminPage() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="
+                        w-full px-4 py-3 rounded-xl border border-gray-300
+                        text-gray-900 placeholder-gray-400
+                        focus:ring-2 focus:ring-blue-500 focus:border-transparent
+                        dark:text-gray-900 dark:placeholder-gray-400 dark:bg-white
+                      "
                     />
                   </div>
                   <div>
@@ -727,7 +747,12 @@ export default function AdminPage() {
                       value={confirmPassword}
                       onChange={(e) => setConfirmPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                      className="
+                        w-full px-4 py-3 rounded-xl border border-gray-300
+                        text-gray-900 placeholder-gray-400
+                        focus:ring-2 focus:ring-blue-500 focus:border-transparent
+                        dark:text-gray-900 dark:placeholder-gray-400 dark:bg-white
+                      "
                     />
                   </div>
 
